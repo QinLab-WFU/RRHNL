@@ -46,7 +46,7 @@ Before training, edit each `images/location.ini` so that its `SLURM`, `Linux`,
 or `Windows` entry points to the real image directory on the current machine.
 An alternative metadata root can be supplied with `--data-dir`.
 
-## Fixed noisy labels
+## Noisy labels
 
  `./noisy_labels` using the following layout:
 
